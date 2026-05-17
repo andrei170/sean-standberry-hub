@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Content Strategy - For Sean - AG1</title>
+<meta name="description" content="Content Strategy - built for Sean Standberry by AG1 Consulting.">
+<meta name="robots" content="noindex">
+<meta property="og:title" content="Content Strategy - For Sean">
+<meta property="og:description" content="Part of the five-piece funnel install built for the seanstandberry.com personal-brand course funnel by AG1 Consulting.">
+<meta property="og:type" content="article">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<script defer data-domain="andrei170.github.io" src="https://plausible.io/js/script.js"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="docs.css">
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-back"><span class="arrow">&larr;</span> Back to Hub</a>
+    <span class="nav-title">For Sean - AG1</span>
+  </div>
+</nav>
+
+<article class="doc">
+  <header class="doc-header">
+    <span class="doc-tag">Phase 3</span>
+    <h1>Sean Standberry | Content Strategy</h1>
+  </header>
+
+  
+<p><strong>Verified:</strong> 2026-05-17
+<strong>Scope:</strong> Route the existing audience surfaces (YouTube, IG, Threads, LinkedIn) to the seanstandberry.com funnel pieces installed in bottleneck-analysis.md. <strong>Zero new content load on Sean.</strong> No new posting cadence required.</p>
+<hr />
+<h2>The Read</h2>
+<p>Sean's content engine is the live asset. The "I Stopped Selling AI Websites" video on the personal-brand YouTube channel and the recent IG short-form on @seanstandberryai are the pre-sell that the static seanstandberry.com hero is missing. This strategy hooks the existing content into the five funnel installs without changing what Sean posts, how often he posts, or who he tags.</p>
+<hr />
+<h2>Audience Surface Map (verified 2026-05-17)</h2>
+<table>
+<thead>
+<tr>
+<th>Surface</th>
+<th>Handle</th>
+<th>Role In The Funnel</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>YouTube (personal-brand)</td>
+<td>@SeanStandberry</td>
+<td>The pre-sell engine. Case-study and tutorial uploads. Inbound to seanstandberry.com via description link.</td>
+</tr>
+<tr>
+<td>Instagram (primary)</td>
+<td>@seanstandberry</td>
+<td>Short-form lifestyle and tutorial. Link-in-bio to seanstandberry.com.</td>
+</tr>
+<tr>
+<td>Instagram (AI-lane)</td>
+<td>@seanstandberryai</td>
+<td>Dedicated AI-agency content lane. Link-in-bio to seanstandberry.com.</td>
+</tr>
+<tr>
+<td>Threads</td>
+<td>@seanstandberry</td>
+<td>Secondary distribution, link-in-profile to seanstandberry.com.</td>
+</tr>
+<tr>
+<td>LinkedIn</td>
+<td>in/seanstandberry</td>
+<td>Agency-leaning surface (LYFE Marketing CEO framing). Inbound to seanstandberry.com via post links and bio link.</td>
+</tr>
+<tr>
+<td>Email (ESP)</td>
+<td>support@seanstandberry.com</td>
+<td>Public-listed contact for existing-account verification. New AG1-built ESP layer captures the upstream list.</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>Routing Rules (one-time setup per surface)</h2>
+<h3>YouTube description link standard</h3>
+<p>Every video description on @SeanStandberry uses a UTM-tagged inbound link:</p>
+<pre><code>https://seanstandberry.com/?utm_source=youtube&amp;utm_medium=description&amp;utm_campaign={video-slug}
+</code></pre>
+<p>Where <code>{video-slug}</code> is a 3-4 word marker for the video (e.g. <code>ai-timelapse-videos</code>, <code>i-stopped-ai-websites</code>, <code>425k-mo-ai-videos</code>). The UTM hits the content-origin routing layer (Piece 05) at the seanstandberry.com root and serves the tier-matched hero.</p>
+<p><strong>Zero new content load.</strong> Sean's editor swaps the existing description link for the tagged version on new uploads. Backfill the top 20 videos in a one-time pass at install time.</p>
+<h3>YouTube pinned-comment standard</h3>
+<p>Every flagship video gets a pinned comment from Sean's account that reads as Sean's voice, not as a script:</p>
+<blockquote>
+<p>If you're trying to figure out where to start with this - I built a 60-second scorecard at the link in the description that returns the next step for your level. Saves you from picking the wrong path.</p>
+</blockquote>
+<p>The pinned comment links to the UTM-tagged inbound link above. Surfaces the scorecard (Piece 02) to the visitor without requiring them to navigate the homepage.</p>
+<h3>Instagram link-in-bio standard</h3>
+<p>Both IG handles use a single UTM-tagged inbound link in the bio:</p>
+<pre><code>https://seanstandberry.com/?utm_source=instagram&amp;utm_medium=bio&amp;utm_campaign=ig-{handle}
+</code></pre>
+<p>Where <code>{handle}</code> is <code>primary</code> for @seanstandberry and <code>ai</code> for @seanstandberryai. The routing layer serves the tier-matched hero per handle.</p>
+<h3>Threads link-in-profile standard</h3>
+<p>Same pattern as IG, with <code>utm_source=threads</code> and <code>utm_medium=profile</code>.</p>
+<h3>LinkedIn bio link standard</h3>
+<p>Same pattern, with <code>utm_source=linkedin</code> and <code>utm_medium=bio</code>. LinkedIn-posted links inside post bodies use <code>utm_medium=post</code> with a campaign tag per post.</p>
+<hr />
+<h2>Per-Surface Inbound Sequencing</h2>
+<h3>YouTube inbound</h3>
+<p>The visitor lands on seanstandberry.com from a YouTube video description. The routing layer reads the <code>utm_campaign={video-slug}</code> parameter and serves a hero with:
+- Headline reflecting the video they just watched ("The AI Timelapse method - the next step" if they came from <code>ai-timelapse-videos</code>)
+- 30-second hero snippet replayed inline (same video, jump-cut to the offer-relevant 30 seconds)
+- Pre-loaded scorecard with the matched starting question for that video's audience tier</p>
+<p>The CTA below the hero stays Get 30-Day Free Trial (the existing affiliate path). The scorecard sits beside it as the parallel route for visitors who want the readiness check before the trial.</p>
+<h3>Instagram inbound</h3>
+<p>The visitor lands from @seanstandberry or @seanstandberryai link-in-bio. The routing layer reads <code>utm_medium=bio</code> and serves a hero with:
+- IG-native register (shorter sentences, more case-study-anchored, calmer)
+- Pre-loaded scorecard with the IG-default starting question ("Where are you in the agency build?")
+- Same Get 30-Day Free Trial affiliate path downstream</p>
+<p>@seanstandberry inbound vs @seanstandberryai inbound surfaces different starting questions (lifestyle-curious vs AI-curious).</p>
+<h3>LinkedIn inbound</h3>
+<p>LinkedIn-bio inbound surfaces the LYFE-Marketing-CEO frame (operator-tier hero, SaaS Pro starting question, Application surface routing for visitors who self-identify as agency operators above $20K/mo MRR).</p>
+<p>LinkedIn-post-link inbound uses the per-post campaign tag to surface a hero matched to the post topic.</p>
+<hr />
+<h2>Content Themes That Already Route</h2>
+<p>The existing content engine on YouTube is doing the audience work. The strategy below ties each existing content theme to the funnel piece it routes to. No new content required; the routing layer reads the source and matches the funnel piece.</p>
+<table>
+<thead>
+<tr>
+<th>Existing Content Theme</th>
+<th>Funnel Piece Routing</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>"I run a $400K/mo agency" case-study uploads</td>
+<td>Operator-tier hero -&gt; Cohort Application route</td>
+</tr>
+<tr>
+<td>AI Videos / SMM tutorial uploads</td>
+<td>AI-Videos hero -&gt; AI Business Blueprint course bonus + Starter trial</td>
+</tr>
+<tr>
+<td>"He Replaced His 9-5" testimonial uploads</td>
+<td>Aspiring-operator hero -&gt; SaaS Playbook bonus + Starter trial</td>
+</tr>
+<tr>
+<td>HighLevel deep-dive uploads</td>
+<td>SaaS Pro hero -&gt; SaaS Pro upgrade or Membership upsell</td>
+</tr>
+<tr>
+<td>Lifestyle / behind-the-scenes IG short-form</td>
+<td>Lifestyle hero -&gt; scorecard pre-load</td>
+</tr>
+<tr>
+<td>LinkedIn agency-operator posts</td>
+<td>Operator-tier hero -&gt; SaaS Pro or Cohort Application route</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>Optional Content Adds (if Sean wants them, not required)</h2>
+<p>These are the only places where the strategy asks Sean to record anything new. All three are one-time, none are recurring.</p>
+<h3>One. Cohort Application Anchor Video (one-time, 2-3 minutes)</h3>
+<p>A single video on the @SeanStandberry channel introducing the Agency Operator Cohort. Operator-to-operator register, no income claim, frames the cohort as "the room I would have wanted at the 5-year mark." Video lives on the Cohort Application landing page and on the channel's public uploads. One pinned-comment link to the Application Typeform.</p>
+<h3>Two. Membership Tour Video (one-time, 3-4 minutes)</h3>
+<p>A single walkthrough of the $997/yr Annual Program Membership inside HighLevel. Shows the bonuses, the community surface, the 1-on-1 Kickoff Call experience. Lives on the seanstandberry.com /membership sub-page (built as part of Piece 01) and on YouTube.</p>
+<h3>Three. Scorecard Demo Video (one-time, 60-90 seconds)</h3>
+<p>A 60-90 second walkthrough of the scorecard from start to finish. Sean talks through the four bands and what they each get. Lives on the scorecard surface itself (above the questions) and as a pinned comment on the flagship YouTube videos.</p>
+<hr />
+<h2>Posting Cadence (no change required)</h2>
+<p>Sean's existing posting cadence on YouTube, IG, Threads, and LinkedIn stays exactly as it is. The strategy is routing, not authoring. The pre-sell engine he already runs gets hooked into the funnel pieces, not replaced.</p>
+<hr />
+<h2>Measurement</h2>
+<p>Per-video and per-handle attribution at the seanstandberry.com root via UTM. Per-band attribution at the scorecard completion event. Per-tier attribution at the HighLevel affiliate purchase event (via the webhook handler in Piece 04). Per-cycle attribution at the Cohort Application surface.</p>
+<p>The four attribution layers stack to give Sean a per-video conversion read for the first time on this funnel: which video drove the scorecard completion, which band converted to which tier, which tier upgraded to which next tier, which cohort cycle came from which inbound source.</p>
+<p>Not financial or business advice. Building an agency or software business involves substantial work and risk. Results vary by operator effort, market conditions, and execution.</p>
+
+  <footer class="doc-footer">
+    <a href="index.html" class="doc-footer-link">Back to Hub</a>
+    <div class="doc-meta">Prepared 2026-05-17 &middot; Built for Sean Standberry</div>
+  </footer>
+</article>
+
+</body>
+</html>

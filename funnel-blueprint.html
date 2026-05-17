@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Funnel Blueprint - For Sean - AG1</title>
+<meta name="description" content="Funnel Blueprint - built for Sean Standberry by AG1 Consulting.">
+<meta name="robots" content="noindex">
+<meta property="og:title" content="Funnel Blueprint - For Sean">
+<meta property="og:description" content="Part of the five-piece funnel install built for the seanstandberry.com personal-brand course funnel by AG1 Consulting.">
+<meta property="og:type" content="article">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<script defer data-domain="andrei170.github.io" src="https://plausible.io/js/script.js"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="docs.css">
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-back"><span class="arrow">&larr;</span> Back to Hub</a>
+    <span class="nav-title">For Sean - AG1</span>
+  </div>
+</nav>
+
+<article class="doc">
+  <header class="doc-header">
+    <span class="doc-tag">Architecture</span>
+    <h1>Sean Standberry | Funnel Blueprint</h1>
+  </header>
+
+  
+<p><strong>Verified:</strong> 2026-05-17
+<strong>Scope:</strong> seanstandberry.com personal-brand course funnel only. Install timeline less than 7 days from kickoff.</p>
+<hr />
+<h2>The Current Funnel (As Of 2026-05-17)</h2>
+<pre><code>YouTube @SeanStandberry --|
+Instagram @seanstandberry-+--&gt; seanstandberry.com (static page) --&gt; gohighlevel.com/sean-standberry --&gt; HighLevel trial signup --&gt; HighLevel checkout (Starter / Unlimited / SaaS Pro)
+Instagram @seanstandberryai-|                                                                                                                              |
+Threads / LinkedIn -------|                                                                                                                              |
+                                                                                                                                                          +--&gt; $997/yr Annual Program Membership upsell
+</code></pre>
+<p><strong>What is observable across the chain:</strong>
+- Pre-sell engine: live (YouTube + IG carry the audience-facing voice)
+- Buy surface: static (no VSL, no scorecard, no application)
+- Email capture upstream: none (HighLevel captures only after trial signup)
+- Cohort tier: none above the $997/yr Membership
+- Welcome flow: flat-line (no segmentation across the 4 buyer tiers)
+- Inbound routing: flat (one hero serves every video source)</p>
+<hr />
+<h2>The Target Funnel (Post-Install)</h2>
+<pre><code>YouTube @SeanStandberry --| (UTM-tagged)
+Instagram @seanstandberry-+--&gt; seanstandberry.com root (content-origin router, Piece 05)
+Instagram @seanstandberryai-|         |
+Threads / LinkedIn -------|         +--&gt; Tier-matched hero with embedded VSL (Piece 01)
+                                      |         |
+                                      |         +--&gt; 60-second scorecard (Piece 02) --&gt; email captured, band-tagged
+                                      |                   |
+                                      |                   +--&gt; Just Starting -----&gt; Starter trial path
+                                      |                   +--&gt; Side Hustle -------&gt; Unlimited trial path
+                                      |                   +--&gt; Running Agency ----&gt; SaaS Pro path
+                                      |                   +--&gt; Ready For Cohort --&gt; Application Typeform
+                                      |
+                                      +--&gt; Get 30-Day Free Trial (direct, for visitors who skip the scorecard)
+                                                  |
+                                                  +--&gt; gohighlevel.com/sean-standberry --&gt; HighLevel trial --&gt; HighLevel checkout
+                                                                              |
+                                                                              +--&gt; Webhook -&gt; ESP tag (Piece 04) -&gt; Segmented welcome flow per tier
+                                                                                              |
+                                                                                              +--&gt; Starter -----&gt; SaaS Pro upsell @ Day 30
+                                                                                              +--&gt; Unlimited ---&gt; SaaS Pro upsell @ Day 30, Membership upsell @ Day 90
+                                                                                              +--&gt; SaaS Pro ----&gt; Membership upsell @ Day 60, Cohort App invite @ Day 90
+                                                                                              +--&gt; Membership --&gt; Cohort App invite @ Day 30
+                                                                                                                                |
+                                                                                                                                +--&gt; Application Typeform (Piece 03)
+                                                                                                                                            |
+                                                                                                                                            +--&gt; Cohort Application review -&gt; kickoff call -&gt; Agency Operator Cohort cycle
+</code></pre>
+<hr />
+<h2>What Sits Where, Before And After</h2>
+<table>
+<thead>
+<tr>
+<th>Surface</th>
+<th>Before</th>
+<th>After</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>seanstandberry.com hero</td>
+<td>Static text + image + button</td>
+<td>7-9 minute VSL in Sean's voice + scorecard + tier-matched hero per inbound source</td>
+</tr>
+<tr>
+<td>Above the trial click</td>
+<td>No filter</td>
+<td>60-second scorecard, email capture, 4 readiness bands, tier-matched routing</td>
+</tr>
+<tr>
+<td>Above the $997/yr Membership</td>
+<td>No tier</td>
+<td>Application-gated Agency Operator Cohort, 6-10 operators/cycle, in-person + 90-day runway</td>
+</tr>
+<tr>
+<td>Underneath the 4 buyer tiers</td>
+<td>Flat welcome flow (HighLevel internal only)</td>
+<td>Webhook-tagged, per-tier segmented welcome flow on owned ESP</td>
+</tr>
+<tr>
+<td>At the seanstandberry.com root</td>
+<td>One hero serves every source</td>
+<td>Content-origin routing layer reads UTM / referrer, serves tier-matched hero per inbound video</td>
+</tr>
+<tr>
+<td>Owned email list</td>
+<td>Inside HighLevel only</td>
+<td>Sean-owned ESP captures upstream of the affiliate click for the first time</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>Day-By-Day Install Schedule (Less Than 7 Days)</h2>
+<h3>Day 1 - Kickoff</h3>
+<ul>
+<li>Brand colour lock (AG1 default + Sean's input on the seanstandberry.com palette for parity)</li>
+<li>Voice calibration off a 30-minute Sean transcript (the recent flagship YouTube video as the source)</li>
+<li>Scorecard questions drafted (6-8 questions, 4 readiness bands)</li>
+<li>Cohort name and price band locked (cohort name lives on the public surface; cycle pricing lives in the Application surface)</li>
+<li>Per-tier welcome-flow tier map drafted (Starter / Unlimited / SaaS Pro / Membership)</li>
+<li>ESP domain alignment (DKIM / SPF / DMARC on seanstandberry.com)</li>
+</ul>
+<h3>Day 2 - Wireframes</h3>
+<ul>
+<li>VSL script v1 (English, operator-grounded, Sean's voice)</li>
+<li>Scorecard logic and routing wired into the hero</li>
+<li>Cohort landing page wireframed (no income claim, no projected revenue, no buyer-revenue guarantee)</li>
+<li>/trial-walkthrough and /agency-blueprint opt-in landing pages wireframed</li>
+<li>HighLevel-affiliate purchase webhook scaffolded</li>
+<li>Content-origin routing layer scaffolded (UTM parser, 3 hero variants)</li>
+</ul>
+<h3>Day 3 - Record + Build</h3>
+<ul>
+<li>VSL film day with Sean (60-90 minute record session for a 7-9 minute final cut)</li>
+<li>Scorecard live on staging</li>
+<li>Cohort landing copy v1</li>
+<li>Per-tier welcome sequences drafted (Sequences 01-03 from email-sequence.md)</li>
+<li>/trial-walkthrough and /agency-blueprint opt-in pages built</li>
+</ul>
+<h3>Day 4 - QA + Edit</h3>
+<ul>
+<li>VSL edit pass 1 (jump cuts, captions, silent-autoplay thumbnail)</li>
+<li>Scorecard QA across 4 bands</li>
+<li>Opt-in landing pages QA across mobile + desktop</li>
+<li>Webhook handler tested end-to-end (test HighLevel trial signup -&gt; tag applied -&gt; welcome sequence fires)</li>
+</ul>
+<h3>Day 5 - Embed</h3>
+<ul>
+<li>VSL embed live on seanstandberry.com hero</li>
+<li>Scorecard public</li>
+<li>Cohort Application Typeform live</li>
+<li>/trial-walkthrough and /agency-blueprint opt-in pages live</li>
+<li>Content-origin routing layer live with 3 hero variants</li>
+</ul>
+<h3>Day 6 - Sequence Load</h3>
+<ul>
+<li>Post-cohort-application email sequence (Sequence 02) loaded</li>
+<li>Buyer-tier segmented welcome sequences (Sequence 03) loaded per tier</li>
+<li>Content-origin opt-in nurture (Sequence 04) loaded</li>
+<li>Scorecard band-nurture sequences (Sequence 01) loaded per band</li>
+<li>Retargeting pixel + analytics installed on every new surface</li>
+</ul>
+<h3>Day 7 - Walkthrough</h3>
+<ul>
+<li>Full funnel walkthrough call with Sean (45 minutes)</li>
+<li>Cohort first-cycle date locked (4 cycles per year recommended)</li>
+<li>Kickoff campaign drafted (YouTube pinned-comment swap, IG bio link swap, LinkedIn post)</li>
+<li>Handoff document delivered (every URL, every webhook, every ESP tag, every Typeform, documented)</li>
+</ul>
+<hr />
+<h2>Required Tech Stack</h2>
+<table>
+<thead>
+<tr>
+<th>Layer</th>
+<th>Tool</th>
+<th>Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Host</td>
+<td>seanstandberry.com (existing)</td>
+<td>No re-platform required</td>
+</tr>
+<tr>
+<td>Affiliate link</td>
+<td>gohighlevel.com/sean-standberry (existing)</td>
+<td>No change</td>
+</tr>
+<tr>
+<td>Scorecard</td>
+<td>Typeform or ScoreApp</td>
+<td>New surface, AG1 builds</td>
+</tr>
+<tr>
+<td>ESP (owned list)</td>
+<td>Klaviyo / ConvertKit / ActiveCampaign</td>
+<td>New layer, AG1 sets up</td>
+</tr>
+<tr>
+<td>Webhook handler</td>
+<td>Zapier / Make / direct webhook</td>
+<td>New layer, AG1 builds</td>
+</tr>
+<tr>
+<td>Application</td>
+<td>Typeform</td>
+<td>New surface, AG1 builds</td>
+</tr>
+<tr>
+<td>Routing layer</td>
+<td>Vercel edge function or Netlify redirects</td>
+<td>New layer, AG1 builds</td>
+</tr>
+<tr>
+<td>VSL host</td>
+<td>Wistia / Vimeo OTT / direct embed</td>
+<td>New asset, AG1 produces</td>
+</tr>
+<tr>
+<td>Analytics</td>
+<td>Plausible / Fathom / GA4</td>
+<td>New layer, AG1 instruments</td>
+</tr>
+</tbody>
+</table>
+<p>Sean's existing HighLevel setup, existing YouTube channel, existing IG handles, existing LinkedIn profile, existing course library, and existing $997/yr Membership stay exactly as they are. The 5-piece install sits on top.</p>
+<hr />
+<h2>Required Sean Time</h2>
+<ul>
+<li>Day 1: 60-minute kickoff call.</li>
+<li>Day 3: 60-90 minute VSL record session (plus optional 30-minute pickup record on Day 4 if needed).</li>
+<li>Day 7: 45-minute walkthrough call.</li>
+<li>Total: ~3.5 hours of Sean's time across the 7-day install.</li>
+</ul>
+<p>Sean's recurring time after install: cohort kickoff call per accepted application (~30 minutes each), cohort cycle delivery (cycle cadence Sean chooses), monthly check-in with AG1 (~30 minutes).</p>
+<hr />
+<h2>Required AG1 Time</h2>
+<p>Full-time delivery across the 7-day install. Post-install: scheduled monthly optimisation pass on the scorecard band-mix, the VSL completion rate, the per-tier welcome-flow conversion, and the cohort application yield.</p>
+<hr />
+<h2>Niche Tone Discipline</h2>
+<p>Every install above stays method-grounded. No income claim, no buyer-revenue projection, no earnings guarantee. The cohort positioning sits at operator development and system design. The Membership positioning sits at community + program access. The scorecard filters fit-mismatched buyers before checkout, which lifts review quality at the source.</p>
+<p>Not financial or business advice. Building an agency or software business involves substantial work and risk. Results vary by operator effort, market conditions, and execution.</p>
+
+  <footer class="doc-footer">
+    <a href="index.html" class="doc-footer-link">Back to Hub</a>
+    <div class="doc-meta">Prepared 2026-05-17 &middot; Built for Sean Standberry</div>
+  </footer>
+</article>
+
+</body>
+</html>
